@@ -1,0 +1,7 @@
+{
+  "start": "2026-12-18",
+  "business_days": 15,
+  "extra_holidays": [
+    "2026-12-24"
+  ]
+}
